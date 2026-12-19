@@ -60,8 +60,8 @@ Butuh [uv](https://docs.astral.sh/uv/), koneksi internet (untuk menarik data), d
 Model bisa diganti lewat `LLM_MODEL` di `.env`. Sumber data NASA dan NOAA tidak butuh API key.
 
 ```bash
-git clone <url-repo-ini>
-cd observasi-langit
+git clone https://github.com/MorphVyn/AIOT_Ricky.git
+cd AIOT_Ricky
 uv sync
 cp .env.example .env            # lalu isi LLM_API_KEY
 uv run python fetch_data.py     # tarik data asli NASA JPL + NOAA ke SQLite (ulangi sebelum demo agar terbaru)
